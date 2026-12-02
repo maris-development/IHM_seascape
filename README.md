@@ -4,7 +4,7 @@ Deze repository ondersteunt data-verkenning en analyse voor de Noordzee en het m
 
 ## Aan de slag
 
-Volg deze stappen om BeaconIHM op je eigen computer te testen. BeaconIHM geeft de agent toegang tot de IHM-datalake.
+Volg deze stappen om BeaconIHM op je eigen computer te testen. BeaconIHM geeft de agent toegang tot de test instantie van IHM data.
 
 ### Vereisten
 
